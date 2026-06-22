@@ -1,0 +1,13 @@
+{
+  "name": "playwright-product-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scrape": "node scrape-products.mjs",
+    "check": "node --check scrape-products.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.53.0"
+  }
+}
